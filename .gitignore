@@ -1,0 +1,106 @@
+# ============================================================================
+# Flask Specific
+# ============================================================================
+# Instance folder contains deployment-specific configs (like database strings)
+instance/
+
+# Flask local environment configuration files
+.webassets-cache
+.env
+.flaskenv
+
+# SQLite databases (commonly used during local Flask development)
+*.db
+*.sqlite
+
+
+# ============================================================================
+# Python Core & Byte-compiled files
+# ============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+
+# ============================================================================
+# Virtual Environments (Never commit your dependencies directly)
+# ============================================================================
+.venv/
+venv/
+ENV/
+env/
+target/
+
+
+# ============================================================================
+# Distribution / Packaging (If you turn your Flask app into a package)
+# ============================================================================
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+flask_session/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+
+# ============================================================================
+# Testing and Coverage
+# ============================================================================
+htmlcov/
+.toast
+.htmlcov
+.spyderproject
+.spyproject
+.lines
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.pytest_cache/
+.pytest/
+
+
+# ============================================================================
+# IDEs and Text Editors
+# ============================================================================
+# JetBrains / PyCharm
+.idea/
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+
+# ============================================================================
+# OS Generated Files
+# ============================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
